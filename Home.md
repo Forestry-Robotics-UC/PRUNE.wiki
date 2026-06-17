@@ -13,7 +13,7 @@ evidence gates (G1 invalid-mask, G2 depth-edge, G3 occlusion, G4 confidence).
 
 PRUNE functions live walkthrough:
 
-https://github.com/Forestry-Robotics-UC/PRUNE/wiki/raw/main/prune_functions_live_demo.mp4
+https://raw.githubusercontent.com/wiki/Forestry-Robotics-UC/PRUNE/prune_functions_live_demo.mp4
 
 ## Start here
 
