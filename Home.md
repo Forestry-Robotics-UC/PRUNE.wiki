@@ -9,6 +9,12 @@ It replaces standard geometric LiDAR-to-camera projection with temporal input
 validation, optional motion pre-correction, and a sequence of point-level
 evidence gates (G1 invalid-mask, G2 depth-edge, G3 occlusion, G4 confidence).
 
+## Demo
+
+PRUNE functions live walkthrough:
+
+https://PASTE_GITHUB_UPLOAD_URL_HERE
+
 ## Start here
 
 - [[Quickstart]] — build, run, test
