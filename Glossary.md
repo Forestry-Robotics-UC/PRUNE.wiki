@@ -17,6 +17,7 @@
 - **G4 / Confidence gate**: suppresses semantic evidence below a configured confidence floor.
 - **Suppression vs. rejection**: suppression keeps the 3D point but resets label/confidence to unknown/zero; rejection removes the point from the output cloud.
 - **Projection-health score**: a [0,1] per-frame diagnostic combining in-front, in-image, and gate-rejection ratios.
+- **Would-hit counter**: per-gate diagnostic that records how many points would have triggered a gate even when that gate is disabled in the active configuration, so disabled gates can still be evaluated for would-be impact without changing the output cloud.
 - **`semantic_input_type`**
   - `labels`: semantic image encodes integer class IDs.
   - `rgb`: semantic image encodes colors; node can pass colors through for visualization (label IDs are not available).

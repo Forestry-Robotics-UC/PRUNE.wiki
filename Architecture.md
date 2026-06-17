@@ -48,6 +48,9 @@
    - A point rejected by an active gate is not passed to later gates.
      Suppression-mode gates keep the 3D point but reset label/confidence.
 6. Optional projection-health diagnostics and adaptive gate tightening.
+   - Each gate computes a [[Glossary#would-hit-counter|would-hit counter]]
+     regardless of whether it is active, so a disabled gate's potential
+     impact can still be measured without changing the output cloud.
 7. Publish semantic `PointCloud2`.
 
 ## Configuration entry points
